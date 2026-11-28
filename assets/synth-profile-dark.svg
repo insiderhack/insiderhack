@@ -1,0 +1,57 @@
+<svg width="960" height="236" viewBox="0 0 960 236" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12,1 L948,1 L959,12 L959,224 L948,235 L12,235 L1,224 L1,12 Z" fill="#09071A" stroke="#4C1D95" stroke-width="1.2"/>
+  <text x="20" y="24" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#00E5FF">SYSTEM PROFILE // NEOFETCH --HUD</text>
+  <text x="940" y="24" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FFB800">[OPERATOR:ACTIVE]</text>
+
+  <rect x="18" y="36" width="210" height="182" rx="8" fill="#120D2B" stroke="#FF2E97" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="34" cy="49" r="3.5" fill="#FF2E97"/>
+  <circle cx="46" cy="49" r="3.5" fill="#FFB800"/>
+  <circle cx="58" cy="49" r="3.5" fill="#00FF9F"/>
+  <text x="212" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#FFB800">CORE</text>
+  <line x1="18" y1="62" x2="228" y2="62" stroke="#4C1D95" stroke-width="1"/>
+
+  <g transform="translate(123,124)">
+    <circle r="48" fill="none" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="16 8 4 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="40" fill="none" stroke="#FF2E97" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="6 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="48" cy="0" r="2.5" fill="#FFB800">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <path d="M98 106 L120 124 L98 142" fill="none" stroke="#FFB800" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="126" y1="142" x2="150" y2="142" stroke="#00E5FF" stroke-width="4.5" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;1;0.25;0.25;1" keyTimes="0;0.45;0.5;0.95;1" dur="2.6s" repeatCount="indefinite"/>
+  </line>
+  <text x="123" y="202" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#00E5FF">@insiderhack</text>
+
+  <rect x="244" y="36" width="698" height="182" rx="8" fill="#120D2B" stroke="#4C1D95" stroke-width="1"/>
+  <text x="264" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">USER</text>
+  <text x="342" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#F8FAFC">Muhammad Rizki Perdana Putra</text>
+
+  <text x="264" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">ROLE</text>
+  <text x="342" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#F8FAFC">Technical Consulting Manager  @  <tspan fill="#00FF9F">Metrodata</tspan></text>
+
+  <text x="264" y="106" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">MISSION</text>
+  <text x="342" y="106" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#F8FAFC">Bridging enterprise consulting &amp; hands-on systems engineering</text>
+
+  <text x="264" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">CRAFT</text>
+  <text x="342" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A5B4FC">Real-Time Streaming · Data &amp; AI Platforms · Full-Stack Web</text>
+
+  <text x="264" y="150" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">ETHOS</text>
+  <text x="342" y="150" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A5B4FC">Clean architecture · Zero-drama ops · Ship with intent</text>
+
+  <text x="264" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">BASE</text>
+  <text x="342" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#F8FAFC">Jakarta, Indonesia (UTC+7)</text>
+
+  <text x="264" y="194" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#FFB800">SIGNAL</text>
+  <text x="342" y="194" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#FF2E97">rizki.putra@metrodata.co.id  ·  linkedin.com/in/muhrizki16</text>
+
+  <line x1="264" y1="208" x2="922" y2="208" stroke="#4C1D95" stroke-width="1"/>
+  <circle cx="264" cy="208" r="2.5" fill="#00E5FF">
+    <animate attributeName="cx" values="264;922;264" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#00E5FF;#FF2E97;#FFB800;#00E5FF" dur="12s" repeatCount="indefinite"/>
+  </circle>
+</svg>

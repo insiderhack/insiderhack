@@ -1,4 +1,4 @@
-name: Sync Cyberpunk Telemetry & Snake
+name: Sync Tokyo Synthwave Telemetry & Snake
 
 on:
   schedule:
@@ -19,13 +19,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Cyberpunk Snake
+      - name: Generate Tokyo Synthwave Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#DB2777&color_dots=#EEF2F6,#BAE6FD,#38BDF8,#0284C7,#0369A1
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF2A85&color_dots=#0D1526,#0A3A52,#0D5E7A,#00A8C6,#00F0FF
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#D97706&color_dots=#F3E8FF,#DDD6FE,#C084FC,#E879F9,#DB2777
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFB800&color_dots=#120D2B,#2E1065,#6D28D9,#DB2777,#FF2E97
 
       - name: Set up Python
         uses: actions/setup-python@v5
