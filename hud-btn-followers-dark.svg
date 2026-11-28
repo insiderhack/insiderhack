@@ -1,7 +1,0 @@
-<svg width="156" height="28" viewBox="0 0 156 28" xmlns="http://www.w3.org/2000/svg">
-  <path d="M5,1 L151,1 L155,5 L155,23 L151,27 L5,27 L1,23 L1,5 Z" fill="#0B1221" stroke="#00FF9F" stroke-opacity="0.8" stroke-width="1.1"/>
-  <circle cx="16" cy="14" r="3.2" fill="#00FF9F">
-    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="28" y="18" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3">FOLLOWERS // <tspan fill="#00FF9F">3</tspan></text>
-</svg>
