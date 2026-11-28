@@ -9,20 +9,18 @@
 
 <br/><br/>
 
-<!-- High-Contrast Cyber Connect & Live Signals -->
-<a href="mailto:rizki.putra@metrodata.co.id"><img src="https://img.shields.io/badge/Email-rizki.putra%40metrodata.co.id-D91B6B?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1221" alt="Email rizki.putra@metrodata.co.id" /></a>
-&nbsp;
-<a href="https://github.com/insiderhack"><img src="https://img.shields.io/badge/GitHub-%40insiderhack-0284C7?style=flat-square&logo=github&logoColor=white&labelColor=0B1221" alt="GitHub @insiderhack" /></a>
-<!-- Optional: add LinkedIn or personal site badges below once you have your URLs
-&nbsp;
-<a href="https://linkedin.com/in/<your-handle>"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B1221" alt="LinkedIn" /></a>
--->
-&nbsp;
-<img src="https://img.shields.io/github/followers/insiderhack?label=Followers&style=flat-square&color=059669&labelColor=0B1221&logo=github&logoColor=white" alt="GitHub Followers" />
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=insiderhack&label=Views&color=7C3AED&style=flat-square" alt="Profile Views" />
+<!-- 1-Row Cyberpunk Connect & Live Signal Pills -->
+<p align="center">
+  <a href="mailto:rizki.putra@metrodata.co.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud-btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud-btn-email-light.svg" /><img src="assets/hud-btn-email-dark.svg" height="28" alt="Email rizki.putra@metrodata.co.id" /></picture></a>
+  &nbsp;
+  <a href="https://github.com/insiderhack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud-btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud-btn-github-light.svg" /><img src="assets/hud-btn-github-dark.svg" height="28" alt="GitHub @insiderhack" /></picture></a>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-light.svg" /><img src="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-dark.svg" height="28" alt="GitHub Followers" /></picture>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=insiderhack&label=VIEWS&color=7C3AED&style=for-the-badge" height="28" alt="Profile Views" />
+</p>
 
-<br/><br/>
+<br/>
 
 <!-- System Profile HUD -->
 <picture>
@@ -60,11 +58,11 @@
 
 <br/><br/>
 
-<!-- Tech Stack Matrix HUD -->
+<!-- Tech Stack Matrix HUD (with Official Brand Logos) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hud-stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hud-stack-light.svg" />
-  <img src="assets/hud-stack-dark.svg" width="100%" alt="Tech Stack Matrix HUD: 26 Modules across App, Streaming, Infra, and Data" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hud-matrix-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hud-matrix-light.svg" />
+  <img src="assets/hud-matrix-dark.svg" width="100%" alt="Tech Stack Matrix HUD: 26 Modules with Brand Logos" />
 </picture>
 
 <br/><br/>

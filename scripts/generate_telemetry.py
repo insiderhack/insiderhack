@@ -16,6 +16,9 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 QUERY = """
 query($login: String!) {
   user(login: $login) {
+    followers {
+      totalCount
+    }
     contributionsCollection {
       totalCommitContributions
       totalPullRequestContributions
@@ -175,6 +178,7 @@ def compute_metrics(user: dict) -> dict:
         "active_pct": active_pct,
         "repo_count": int(user["repositories"]["totalCount"]),
         "pr_count": int(cc["totalPullRequestContributions"]),
+        "followers": int(user["followers"]["totalCount"]),
         "top_langs": top_langs,
         "synced_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     }
@@ -317,6 +321,21 @@ def render_waveform_svg(m: dict, mode: str) -> str:
 """
 
 
+def render_followers_btn_svg(m: dict, mode: str) -> str:
+    """Render a 28px-tall Cyberpunk HUD pill for live GitHub followers."""
+    t = THEMES[mode]
+    bg = "#0B1221" if mode == "dark" else "#FFFFFF"
+    count_txt = html.escape(str(m["followers"]))
+    return f"""<svg width="156" height="28" viewBox="0 0 156 28" xmlns="http://www.w3.org/2000/svg">
+  <path d="M5,1 L151,1 L155,5 L155,23 L151,27 L5,27 L1,23 L1,5 Z" fill="{bg}" stroke="{t["green"]}" stroke-opacity="0.8" stroke-width="1.1"/>
+  <circle cx="16" cy="14" r="3.2" fill="{t["green"]}">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="28" y="18" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="{t["text"]}">FOLLOWERS // <tspan fill="{t["green"]}">{count_txt}</tspan></text>
+</svg>
+"""
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Generate Cyberpunk HUD telemetry SVGs")
     parser.add_argument("--user", required=True, help="GitHub username")
@@ -344,6 +363,9 @@ def main() -> int:
         )
         (out_dir / f"hud-waveform-{mode}.svg").write_text(
             render_waveform_svg(metrics, mode), encoding="utf-8"
+        )
+        (out_dir / f"hud-btn-followers-{mode}.svg").write_text(
+            render_followers_btn_svg(metrics, mode), encoding="utf-8"
         )
 
     print(
