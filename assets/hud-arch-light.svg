@@ -1,0 +1,61 @@
+<svg width="960" height="215" viewBox="0 0 960 215" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12,1 L948,1 L959,12 L959,203 L948,214 L12,214 L1,203 L1,12 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="24" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#0284C7">ARCHITECTURE PIPELINE // END-TO-END FLOW</text>
+  <text x="940" y="24" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#475569">04 STAGES</text>
+
+  <!-- Card 1: Web & APIs -->
+  <rect x="16" y="40" width="214" height="154" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="32" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0284C7">01 // WEB &amp; APIS</text>
+  <text x="32" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Next.js · NestJS · Go</text>
+  <text x="32" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">TypeScript · Java</text>
+  <text x="32" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">REST · gRPC APIs</text>
+  <rect x="32" y="168" width="182" height="4" rx="2" fill="#0284C7" fill-opacity="0.4"/>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="230" y1="117" x2="249" y2="117" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="247,113 254,117 247,121" fill="#64748B"/>
+  <circle cx="230" cy="117" r="3" fill="#0284C7" opacity="0">
+    <animate attributeName="cx" values="230;252" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Card 2: Streaming -->
+  <rect x="254" y="40" width="214" height="154" rx="8" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="270" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#059669">02 // STREAMING</text>
+  <text x="270" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Kafka · Confluent</text>
+  <text x="270" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Event-Driven Pipelines</text>
+  <text x="270" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Real-Time CDC</text>
+  <rect x="270" y="168" width="182" height="4" rx="2" fill="#059669" fill-opacity="0.4"/>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="468" y1="117" x2="487" y2="117" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="485,113 492,117 485,121" fill="#64748B"/>
+  <circle cx="468" cy="117" r="3" fill="#059669" opacity="0">
+    <animate attributeName="cx" values="468;490" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Card 3: Data & AI -->
+  <rect x="492" y="40" width="214" height="154" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="508" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#7C3AED">03 // DATA &amp; AI</text>
+  <text x="508" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Spark · Cloudera</text>
+  <text x="508" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Python · Scala · SQL</text>
+  <text x="508" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Talend · Tableau</text>
+  <rect x="508" y="168" width="182" height="4" rx="2" fill="#7C3AED" fill-opacity="0.4"/>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="706" y1="117" x2="725" y2="117" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="723,113 730,117 723,121" fill="#64748B"/>
+  <circle cx="706" cy="117" r="3" fill="#7C3AED" opacity="0">
+    <animate attributeName="cx" values="706;728" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Card 4: Platform -->
+  <rect x="730" y="40" width="214" height="154" rx="8" fill="#FFFFFF" stroke="#DB2777" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="746" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#DB2777">04 // PLATFORM</text>
+  <text x="746" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">K8s · Terraform</text>
+  <text x="746" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Docker · Ansible</text>
+  <text x="746" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Prometheus · Grafana</text>
+  <rect x="746" y="168" width="182" height="4" rx="2" fill="#DB2777" fill-opacity="0.4"/>
+</svg>

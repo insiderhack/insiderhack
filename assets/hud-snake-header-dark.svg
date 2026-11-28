@@ -1,0 +1,5 @@
+<svg width="960" height="36" viewBox="0 0 960 36" xmlns="http://www.w3.org/2000/svg">
+  <path d="M8,1 L952,1 L959,8 L959,28 L952,35 L8,35 L1,28 L1,8 Z" fill="#070B14" stroke="#1F3A5F" stroke-width="1.2"/>
+  <text x="20" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#00F0FF">CONTRIBUTION SNAKE // DAILY AUTOMATION</text>
+  <text x="940" y="22" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#FF2A85">OUTPUT // LIVE</text>
+</svg>
