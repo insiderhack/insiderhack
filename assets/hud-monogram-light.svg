@@ -1,0 +1,14 @@
+<svg width="210" height="180" viewBox="0 0 210 180" xmlns="http://www.w3.org/2000/svg">
+  <path d="M14,1 L196,1 L209,14 L209,166 L196,179 L14,179 L1,166 L1,14 Z" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2"/>
+  <line x1="1" y1="28" x2="209" y2="28" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="18" cy="14.5" r="3.5" fill="#DB2777"/>
+  <circle cx="30" cy="14.5" r="3.5" fill="#D97706"/>
+  <circle cx="42" cy="14.5" r="3.5" fill="#059669"/>
+  <text x="192" y="18" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#059669">HUD</text>
+
+  <path d="M58 64 L90 92 L58 120" fill="none" stroke="#059669" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="102" y1="120" x2="150" y2="120" stroke="#0284C7" stroke-width="6" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;1;0.2;0.2;1" keyTimes="0;0.45;0.5;0.95;1" dur="2.2s" repeatCount="indefinite"/>
+  </line>
+  <text x="105" y="156" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#0284C7">@insiderhack</text>
+</svg>

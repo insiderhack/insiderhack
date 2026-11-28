@@ -1,0 +1,11 @@
+<svg width="960" height="64" viewBox="0 0 960 64" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10,1 L950,1 L959,10 L959,54 L950,63 L10,63 L1,54 L1,10 Z" fill="#0B1221" stroke="#1F3A5F" stroke-width="1.2"/>
+  <text x="22" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8B949E">
+    <tspan fill="#00FF9F">$</tspan>
+    <tspan dx="6">echo &quot;The best infrastructure is the one you never have to think about.&quot;</tspan>
+  </text>
+  <circle cx="674" cy="32" r="3.8" fill="#00FF9F">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="938" y="36" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#00F0FF">SYNC: 0 */6 * * * UTC // GH-ACTIONS</text>
+</svg>
