@@ -15,7 +15,7 @@
   &nbsp;
   <a href="https://github.com/insiderhack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud-btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud-btn-github-light.svg" /><img src="assets/hud-btn-github-dark.svg" height="28" alt="GitHub @insiderhack" /></picture></a>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-light.svg" /><img src="https://raw.githubusercontent.com/insiderhack/insiderhack/output/hud-btn-followers-dark.svg" height="28" alt="GitHub Followers" /></picture>
+  <a href="https://id.linkedin.com/in/muhrizki16"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud-btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud-btn-linkedin-light.svg" /><img src="assets/hud-btn-linkedin-dark.svg" height="28" alt="LinkedIn muhrizki16" /></picture></a>
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=insiderhack&label=VIEWS&color=7C3AED&style=for-the-badge" height="28" alt="Profile Views" />
 </p>
