@@ -2,9 +2,9 @@
 
 <!-- Cyberpunk Netrunner HUD Hero Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hud-header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hud-header-light.svg" />
-  <img src="assets/hud-header-dark.svg" width="100%" alt="root@insiderhack://metrodata — Muhammad Rizki Perdana Putra" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hud-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hud-hero-light.svg" />
+  <img src="assets/hud-hero-dark.svg" width="100%" alt="root@insiderhack://metrodata — Muhammad Rizki Perdana Putra" />
 </picture>
 
 <br/><br/>

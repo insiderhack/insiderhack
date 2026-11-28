@@ -24,21 +24,50 @@
   <polyline points="12,196 12,208 28,208" fill="none" stroke="#FF2A85" stroke-width="1.6"/>
   <polyline points="948,196 948,208 932,208" fill="none" stroke="#00F0FF" stroke-width="1.6"/>
 
-  <!-- Right-side HUD telemetry node -->
-  <rect x="752" y="58" width="180" height="132" rx="6" fill="#0B1221" stroke="#1F3A5F" stroke-width="1"/>
+  <!-- Right-side animated HUD telemetry node -->
+  <rect x="752" y="58" width="180" height="132" rx="6" fill="#0B1221" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.1">
+    <animate attributeName="stroke-opacity" values="0.28;0.72;0.28" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Subtle laser scanline sweep inside NODE card -->
+  <rect x="754" y="60" width="176" height="1.5" fill="#00F0FF" opacity="0">
+    <animate attributeName="y" values="60;186;60" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.3;0.3;0" keyTimes="0;0.1;0.9;1" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
   <text x="766" y="79" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#00F0FF">NODE // JKT-01</text>
+  <!-- Radar sonar ring + pulsing LED -->
+  <circle cx="914" cy="75" r="4" fill="none" stroke="#00FF9F" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="4;11" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
   <circle cx="914" cy="75" r="4" fill="#00FF9F">
-    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <line x1="766" y1="88" x2="918" y2="88" stroke="#1F3A5F" stroke-width="1"/>
   <text x="766" y="108" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">LINK   <tspan fill="#00FF9F">ONLINE</tspan></text>
   <text x="766" y="126" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">LOC    <tspan fill="#E6EDF3">INDONESIA</tspan></text>
   <text x="766" y="144" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8B949E">SYNC   <tspan fill="#00F0FF">AUTO-6H</tspan></text>
-  <rect x="766" y="168" width="10" height="8" rx="1" fill="#00F0FF" opacity="0.4"/>
-  <rect x="780" y="164" width="10" height="12" rx="1" fill="#00F0FF" opacity="0.6"/>
-  <rect x="794" y="159" width="10" height="17" rx="1" fill="#00F0FF" opacity="0.8"/>
-  <rect x="808" y="154" width="10" height="22" rx="1" fill="#00FF9F"/>
-  <rect x="822" y="160" width="10" height="16" rx="1" fill="#FF2A85"/>
+
+  <!-- 5 Live Equalizer Signal Bars (bottom pinned at y=176) -->
+  <rect x="766" y="168" width="10" height="8" rx="1" fill="#00F0FF" opacity="0.55">
+    <animate attributeName="y" values="168;158;170;162;168" dur="1.25s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="8;18;6;14;8" dur="1.25s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="780" y="164" width="10" height="12" rx="1" fill="#00F0FF" opacity="0.72">
+    <animate attributeName="y" values="164;154;166;158;164" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="12;22;10;18;12" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="794" y="159" width="10" height="17" rx="1" fill="#00F0FF" opacity="0.9">
+    <animate attributeName="y" values="159;167;153;163;159" dur="1.05s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="17;9;23;13;17" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="808" y="154" width="10" height="22" rx="1" fill="#00FF9F">
+    <animate attributeName="y" values="154;164;152;161;154" dur="1.35s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="22;12;24;15;22" dur="1.35s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="822" y="160" width="10" height="16" rx="1" fill="#FF2A85">
+    <animate attributeName="y" values="160;153;167;157;160" dur="1.15s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="16;23;9;19;16" dur="1.15s" repeatCount="indefinite"/>
+  </rect>
   <text x="918" y="175" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">99.9%</text>
 
   <!-- Left terminal identity -->
