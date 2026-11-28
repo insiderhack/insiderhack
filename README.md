@@ -66,9 +66,9 @@ contact     : rizki.putra@metrodata.co.id
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg" />
-  <img src="assets/architecture-dark.svg" width="100%" alt="End-to-End Architecture Pipeline: Web & APIs -> Streaming -> Data & AI -> Platform" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg" />
+  <img src="assets/pipeline-dark.svg" width="100%" alt="End-to-End Architecture Pipeline: Web & APIs -> Streaming -> Data & AI -> Platform" />
 </picture>
 
 </div>
